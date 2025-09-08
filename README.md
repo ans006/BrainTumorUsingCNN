@@ -38,7 +38,7 @@ A deep learning project that leverages Convolutional Neural Networks (CNN) to cl
 The model is trained on MRI Brain Tumor datasets (publicly available on Kaggle).
 
 Brain MRI Dataset – Kaggle
- (insert actual link if you used one)
+
 
 ## ⚙️ Installation & Usage
 # Clone the repository
@@ -67,7 +67,10 @@ Model Accuracy: ~XX% (replace with your results)
 
 Example Grad-CAM heatmap highlighting tumor region:
 
+<img width="926" height="441" alt="Screenshot 2025-09-08 224740" src="https://github.com/user-attachments/assets/7fc223db-2a11-4d73-b0f2-775709a3dde9" />
+<img width="924" height="390" alt="Screenshot 2025-09-08 224903" src="https://github.com/user-attachments/assets/c9534575-f64a-4976-8ef3-ea3de34730ba" />
 
+note: MRI images are for reference purpose only.
 
 ## 🧑‍⚕️ Disclaimer
 
